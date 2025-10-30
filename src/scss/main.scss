@@ -5,3 +5,19 @@
 @use 'layout/header';
 @use 'layout/footer';
 @use 'pages/index';
+
+.page__module2 {
+    background-color: white;
+    margin-top: 50px;
+    text-align: justify;
+}
+
+.page__module3 {
+    background-color: lightgreen;
+    margin-top: 5px;
+    text-align: center;
+    display:flex;
+    flex-direction:row;
+
+}
+

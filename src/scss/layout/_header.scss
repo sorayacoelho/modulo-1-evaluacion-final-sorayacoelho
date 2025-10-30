@@ -1,5 +1,41 @@
-.page__header {
+/*.page__header {
   display: flex;
   justify-content: space-evenly;
   margin-bottom: 3rem;
+}*/
+
+.hamburger{
+	position:fixed;
+  background-color:green;
+	left:0;
+	top:0;
+	height: 30px;
+	width:30px;
+	padding:2px;}
+
+  ._layer{
+	background:white;
+	margin-bottom:2px;
+	border-radius:2px;
+	width: 24px;
+	height:4px;
+	opacity:1;}
+
+  img {
+  position: absolute;
+  left: 2px;
+  top: 2px;
+  height: 300px;
+	width: 300px;
+  z-index: -1;
 }
+
+
+  .page__module1 {
+    color: white;
+    margin-top: 250px;;
+    margin-bottom: 5px;
+    margin-right: 10px;
+    text-align: center;
+ 
+  }
