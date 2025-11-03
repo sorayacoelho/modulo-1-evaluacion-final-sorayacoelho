@@ -4,38 +4,50 @@
   margin-bottom: 3rem;
 }*/
 
-.hamburger{
-	position:fixed;
-  background-color:green;
-	left:0;
-	top:0;
-	height: 30px;
-	width:30px;
-	padding:2px;}
-
-  ._layer{
-	background:white;
-	margin-bottom:2px;
-	border-radius:2px;
-	width: 24px;
-	height:4px;
-	opacity:1;}
-
-  img {
-  position: absolute;
-  left: 2px;
-  top: 2px;
-  height: 300px;
-	width: 300px;
-  z-index: -1;
-}
-
-
-  .page__module1 {
-    color: white;
-    margin-top: 250px;;
-    margin-bottom: 5px;
-    margin-right: 10px;
+  .header {
+    color:white;
+    background-image: url("/images/cover.jpeg");
+    background-size: cover;
     text-align: center;
- 
+    position: relative;
+    margin-bottom: 0px;
+    margin-top: 0px;
+    
   }
+    .header img {
+      position: relative;
+      right: 18rem;
+      background-color: #6c933e;
+      padding: 1rem;
+    }
+
+
+   .header__info {
+      color: white;
+      background-image: url ("/images/cover.jpeg") ;
+      margin-top: 15rem;
+      margin-bottom: 0rem;
+      margin-right: 0.5rem;
+      text-align: center;
+      position: relative;
+      bottom: 50px;
+  
+    }
+ 
+     .header__info img {
+      background-color:white;
+      position: relative;
+      left: 1rem
+      
+     }
+
+
+    .header
+    h1 {
+      text-align: center;
+    }
+
+
+    /*Media queries - Móvil*/
+
+    
